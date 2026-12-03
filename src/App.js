@@ -6,12 +6,12 @@ import Footer from './Components/Footer';
 import CTA from './Components/CTA';
 import Testimonials from './Components/Testimonials';
 
-import Home from './pages/Home';
-import About from './Pages/About';
-import Products from './Pages/Products';
-import Services from './Pages/Services';
-import Contact from './Pages/Contact';
-import FAQs from './Pages/FAQs';
+import Home from './Pages/Home/Home';
+import About from './Pages/About/About';
+import Products from './Pages/Products/Products';
+import Services from './Pages/Services/Services';
+import Contact from './Pages/Contact/Contact';
+import FAQs from './Pages/FQSs/FAQs';
 
 function App() {
   const [page, setPage] = useState('Home');
