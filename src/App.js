@@ -6,7 +6,7 @@ import Footer from './Components/Footer';
 import CTA from './Components/CTA';
 import Testimonials from './Components/Testimonials';
 
-import Home from './Pages/Home';
+import Home from './pages/Home';
 import About from './Pages/About';
 import Products from './Pages/Products';
 import Services from './Pages/Services';

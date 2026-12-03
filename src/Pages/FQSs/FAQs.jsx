@@ -1,34 +1,23 @@
 import React from 'react';
 
 function FAQs() {
-  return (
-    <div className="container py-5">
-      <h2>Frequently Asked Questions</h2>
+  const questions = [
+    'How can I explore available cars?',
+    'Do you provide car insurance information?',
+    'How can I contact your team?'
+  ];
 
-      <div className="accordion mt-4" id="faq">
-        {[
-          'How can I explore available cars?',
-          'Do you provide car insurance information?',
-          'Can I contact your team for assistance?'
-        ].map((question, i) => (
-          <div className="accordion-item" key={i}>
-            <h2 className="accordion-header">
-              <button className="accordion-button collapsed"
-                data-bs-toggle="collapse"
-                data-bs-target={`#faq${i}`}>
-                {question}
-              </button>
-            </h2>
-            <div id={`faq${i}`} className="accordion-collapse collapse"
-              data-bs-parent="#faq">
-              <div className="accordion-body">
-                Yes! Contact our team for more information.
-              </div>
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
+  return (
+    <section className="section">
+      <h1>FREQUENTLY ASKED QUESTIONS</h1>
+
+      {questions.map((question, index) => (
+        <details className="faq" key={index}>
+          <summary>{question}</summary>
+          <p>Please contact our team for more information.</p>
+        </details>
+      ))}
+    </section>
   );
 }
 
